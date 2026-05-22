@@ -1,0 +1,40 @@
+# Maven build directories
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDEs and editors
+.idea/
+*.iml
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+
+# Logs and temp files
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+
+# Node / frontend build
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Local docker data
+postgres_data/
+rabbitmq_data/
